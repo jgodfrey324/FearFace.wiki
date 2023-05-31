@@ -24,3 +24,8 @@ FearFace, a FaceBook clone, is a website for users to share thoughts, stories, o
 * Logged in users can follow other users.
 * Logged in users can unfollow users.
 * Logged in users can see a list of people they follow.
+## 6. Bonus Features:
+* Logged in user can make a review on a product they don't own
+* Logged in users can search for a product
+* Logged in users can search for other users
+* Logged in users can message other users for product interest
