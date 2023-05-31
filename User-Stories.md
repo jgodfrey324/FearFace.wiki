@@ -31,7 +31,7 @@
 # Posts
 ### Create Posts
 * As a logged in user, I want to be able to make a new post.
-  * When I'm on the /new-post page:
+  * When I'm on the /posts and /users/:id pages:
     * I can write and submit a new post.
       * So that I can share my thoughts, threats and screams with my friends.
 ### Viewing Posts
