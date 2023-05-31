@@ -3,9 +3,9 @@ FearFace, a FaceBook clone, is a website for users to share thoughts, stories, o
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (like commenting/liking on posts, friending, messaging in the marketplace).
+* Users can't use certain features without logging in (like generally stalking the site).
 * Logged in users are directed to the main feed which displays several recent posts from users they follow.
-* Logged out users are directed to the main feed displaying several recent posts, ability to access certain tabs is no longer present.
+* Logged out users are directed to the login/sign up page.
 ## 2. Posts
 * Logged in users can post.
 * Logged in users can view all their posts on their profile.
