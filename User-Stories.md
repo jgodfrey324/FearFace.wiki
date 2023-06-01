@@ -27,7 +27,6 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to a page displaying the Log In.
       * So that I can easily log out to keep my information secure.
-
 # Posts
 ### Create Posts
 * As a logged in user, I want to be able to make a new post.
@@ -53,3 +52,35 @@
   * When I'm on the /posts, or /users/:id/posts pages:
     * I can click "Delete" to permanently delete a post I've made.
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+# Friends
+### Viewing Friends
+* As a logged-in user, I want to be able to view my list of friends.
+  * When I'm on my /users/:id page:
+    * I can see a list of my friends' usernames or profile pictures.
+      * So that I can quickly access and navigate to their profiles.
+### Adding Friends
+* As a logged-in user, I want to be able to add friends to my friends list.
+  * When I'm on the /users/:id page or viewing a user's profile:
+    * I can click on an "Add Friend" button to add that user to my friends list.
+      * So that I can connect and interact with other users/user's posts on the platform.
+### Deleting Friends
+* As a logged-in user, I want to be able to remove friends from my network.
+  * When I'm on my friends /users/:id page:
+    * I can click on a "Remove Friend" button next to a friend's name or profile.
+      * So that I can remove friends that I don't want to be connected with.
+# Comments
+### Viewing Comments
+* As a logged-in user, I want to be able to view comments on a specific post or page.
+  * When I'm on a /users/:id page,
+    * I can see a list of comments related to that post, including the comment author's name or profile picture and the content of the comment.
+      * So that I can read and engage with the comments left by other users. 
+### Adding Comments
+* As a logged-in user, I want to be able to add comments to a post or page.
+  * When I'm on /users/:id page,
+    * I can enter my comment in a comment input field and click a "Post Comment" button to submit my comment.
+      * So that I can share my thoughts, opinions, or feedback on the post. I can even scare the people I follow with my spells
+### Deleting Comments
+* As a logged-in user, I want to be able to delete my own comments.
+  * When I'm viewing /users/:id/ page and I have previously left a comment:
+    * I can click on a "Delete" button next to my comment to remove it.
+      * So that I can remove my comment if I change my mind or decide not to put a spell on someone anymore.
