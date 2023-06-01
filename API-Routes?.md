@@ -16,7 +16,7 @@ A logged in user may view comments made on a post.
 ### Friends
 A logged in user can 'friend' or 'unfriend' a user without causing a redirect.
 
-`POST /api/friends`
+`POST /api/users/:id/friends`
 `DELETE /api/friends/:id`
 
 A logged in user may view a list of the users they follow.
@@ -27,7 +27,7 @@ A logged in user may view a list of the users they follow.
 ### Products
 A logged in user may post/update or delete a product without causing a redirect.
 
-`POST /api/products`
+`POST /api/users/:id/products`
 `PUT /api/products/:id`
 `DELETE /api/products/:id`
 
@@ -43,7 +43,7 @@ A logged in user may view all their posted products.
 ### Posts
 A logged in user may post/update or delete a post without causing a redirect.
 
-`POST /api/posts`
+`POST /api/users/:id/posts`
 `PUT /api/posts/:id`
 `DELETE /api/posts/:id`
 
