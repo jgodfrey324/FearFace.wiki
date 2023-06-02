@@ -144,7 +144,6 @@
 
 * optional comments slice:
 
-{ 
   comments: {
     post: {
       2: {}
@@ -158,7 +157,7 @@
       20: {}
     }
   }
-}
+
 
 ```
 
