@@ -1,5 +1,5 @@
 ```js
-{
+store = {
   session: {
     user: {
          id: 1,
