@@ -44,7 +44,7 @@ store = {
         }
       },
       user: {
-        id: 1
+        id: 1,
         username: 'Demo-lition',
         first_name: 'Demo',
         last_name: 'Lition',
